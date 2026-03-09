@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cad57345382f59d4ba5fdb8aa8fd2144, type: 3}
+  m_Name: Level_01_Waves
+  m_EditorClassIdentifier: Assembly-CSharp::AkilaFPS.WaveSystem.LevelWaveSettings
+  LevelName: Level 1
+  LevelDescription: 
+  LevelThumbnail: {fileID: 0}
+  UseDifficultyCurve: 1
+  DifficultyCountCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1.3428574
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  DifficultyBudgetCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 2
+      inSlope: 1
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  UseSpawnThrottling: 1
+  MaxConcurrentEnemies: 50
+  MinSpawnInterval: 0.1
+  QueueSpawnsWhenFull: 1
+  MaxQueueSize: 100
+  Waves:
+  - WaveName: Wave 1
+    Description: 
+    DelayBeforeWaveStart: 3
+    UseBudgetSystem: 0
+    TotalBudget: 500
+    BudgetOverridesCount: 1
+    SpawnGroups:
+    - EnemyPrefab: {fileID: 3183405097663206634, guid: 55be21465725af4459369dd8efe1fd8a,
+        type: 3}
+      Count: 10
+      SpawnDelay: 0.5
+      SpawnPointIndex: 0
+      DifficultyMultiplier: 1
+      ManualCost: 10

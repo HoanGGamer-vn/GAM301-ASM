@@ -1,0 +1,43 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/UserSettings/
+/[Aa]ssets/Plugins/**/userprefs*
+
+# Visual Studio / Rider
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Build outputs
+*.apk
+*.aab
+
+# Unity temp build
+.utmp/
+ASM_BurstDebugInformation_DoNotShip/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# JetBrains Rider
+.idea/
+
+# Asset meta data should be included
+!/[Aa]ssets/**/*.meta
+
+# Ignore crash reports, logs and reports
+/[Ll]ogs/
+sysinfo.txt
